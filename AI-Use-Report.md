@@ -11,7 +11,7 @@
 
 Did you use an AI tool for this lab?
 
-- [ ] Yes
+- [x ] Yes
 - [ ] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
@@ -20,13 +20,13 @@ If yes, complete the sections below. If no, write “No AI tool was used” unde
 
 Examples: GitHub Copilot, ChatGPT, Microsoft Copilot, or another tool.
 
-Tool:
+Tool github copilot
 
 ## Assistance Requested
 
 Describe what you asked the AI tool to help you understand or troubleshoot.
 
-Response:
+Response: I asked AI to check my check and see if its the correct coding
 
 ## How I Used the Assistance
 
@@ -38,16 +38,16 @@ Response:
 
 Explain how you tested the code and confirmed that the AI assistance was accurate.
 
-Response:
+Response: I asked Ai to check for any errors an correction.
 
 ## What I Learned
 
 Describe one concept or programming skill you understand better after completing the lab.
 
-Response:
+Response: I understand the file.open open AI gave me an overview of what the code does.
 
 ## Summary
 
 Provide any additional information about your use of AI for this lab.
 
-Response:
+Response: none 
